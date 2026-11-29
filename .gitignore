@@ -18,6 +18,9 @@
 !/tests/*.py
 /docs/*
 !/docs/architecture.jpg
+!/docs/Figure_1.jpg
+!/docs/Figure_2.jpg
+!/docs/Figure_5.jpg
 !/docs/interface.md
 !/docs/model_card.md
 /weights/*

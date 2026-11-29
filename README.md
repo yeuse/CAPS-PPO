@@ -8,9 +8,29 @@ This repository provides the policy networks, a portable behavioral cloning (BC)
 
 **The railway data are confidential and are not distributed.** Route geometry, station identities and coordinates, timetables, event locations, demonstration trajectories, experiment records, and the private simulator are excluded. The numerical smoke test below checks software execution only; it is not a train simulation or evidence of control performance. Reproducing the paper's private-route results requires the withheld environment and data.
 
+## Problem setting and framework
+
+![Figure 1: train control setting](docs/Figure_1.jpg)
+
+**Figure 1.** A local TSR is announced during a journey. Station labels, gradient strips, speed curves and notch curves are schematic; vehicle photographs are illustrative. This figure does not disclose the experimental railway geometry.
+
+![Figure 2: CAPS-PPO control framework](docs/Figure_2.jpg)
+
+**Figure 2.** Offline policy training and online constrained control. The normalized observation feeds the MLP, while predictive screening supplies the feasible-action mask. The MLP drawing describes an individual actor; the checkpoint's branch routing is specified in the model card.
+
 ![CAPS-PPO training architecture](docs/architecture.jpg)
 
 The figure is a conceptual overview. The exported checkpoint additionally retains its inherited normal-operation repair branch; the exact routing is described in the model card.
+
+## Selected experimental result
+
+![Figure 5: TSR comparison](docs/Figure_5.jpg)
+
+**Figure 5.** Frozen-system comparison under TSRs with measured computation delay. Successful policy or returned-plan execution is recorded in 38/45 tasks for CAPS-PPO, 34/45 for PSO and 0/45 for DP under the tested settings. Completion without a returned plan is not counted as planner-supported success.
+
+Energy is positive mechanical traction energy over the full journey. CAPS-PPO uses 5.64% less pooled energy than PSO on their 34 common successful tasks: 1.32% more on nine nominal tasks and 9.50% less on 25 additional-condition tasks. These groups belong to reused development comparisons, not an independent generalization test. DP has no eligible paired energy comparison.
+
+The timing panel reports mean **cumulative computation after notification** across all 45 cases, excluding plant simulation and the shared prefix; it is not single-decision inference latency. The figure uses one recorded run per case, without repeated-run uncertainty estimates. Only this aggregate image is distributed; underlying task records and railway data remain excluded.
 
 ## Included files
 
@@ -23,6 +43,8 @@ The figure is a conceptual overview. The exported checkpoint additionally retain
 | `weights/caps_ppo.pt` | Trained weights: a plain PyTorch tensor dictionary |
 | `weights/manifest.json` | Weight checksum and model dimensions |
 | `docs/architecture.jpg` | Architecture diagram |
+| `docs/Figure_1.jpg`, `docs/Figure_2.jpg` | Problem-setting and control-framework diagrams |
+| `docs/Figure_5.jpg` | Aggregate TSR comparison figure |
 | `tests/` | Software checks, including frozen branches and causal switching |
 
 ## Installation and quick check

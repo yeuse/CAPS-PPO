@@ -9,8 +9,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 515,
-      "sha256": "e42b463d6f206fe53313192eb5e284eb54887d67f3a0c922f90383cc55c27789"
+      "bytes": 575,
+      "sha256": "fb46d09c0204b1dfe5c1c3954925285b438423c18393640d1b65c4603b0648fa"
     },
     {
       "path": "LICENSE",
@@ -19,13 +19,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 8035,
-      "sha256": "56420f76ecc83c936b055475cf143f0afe969b3c58cd81762189979c92fdfb7f"
+      "bytes": 10006,
+      "sha256": "30a36abbf4c57e4c818c64ab983098d7d9580b5bb2f64db64cedd1f739399969"
     },
     {
       "path": "README_zh.md",
-      "bytes": 3377,
-      "sha256": "68333e8ec078b6eaab4f487837d2d36c8c7af2bfdb342f7b2babeef484202d8e"
+      "bytes": 4634,
+      "sha256": "ce9258a89ed5ed0022949c8dfd1c0f3f5aae655c61761c0cd9b609399ed96568"
     },
     {
       "path": "caps_ppo/__init__.py",
@@ -71,6 +71,21 @@
       "path": "caps_ppo/training.py",
       "bytes": 10857,
       "sha256": "adc156fa287cfac5c92bef143a713b678e5fe974a8ed31a9f0add285d4844d25"
+    },
+    {
+      "path": "docs/Figure_1.jpg",
+      "bytes": 670226,
+      "sha256": "962c0ce44d69b0faf02614c0f5e2660156da94f6736f287e32b2d5dce341b6b0"
+    },
+    {
+      "path": "docs/Figure_2.jpg",
+      "bytes": 808378,
+      "sha256": "3faf03de3593f94cf57e511da1a15f8a605a1986b89347da5854ea0123f514ec"
+    },
+    {
+      "path": "docs/Figure_5.jpg",
+      "bytes": 732048,
+      "sha256": "2ec544308f2df4a1a73527537cfed176c7660e3d3600a2ae600a932e04d0be81"
     },
     {
       "path": "docs/architecture.jpg",
