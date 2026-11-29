@@ -1,0 +1,116 @@
+{
+  "scope": "Public release artifact inventory; excludes private data and experiment outputs",
+  "license": "MIT",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 109,
+      "sha256": "2ebc8b914756da5c861bd6016293a4f0a793f56ee976af43bee195afb7a60cf6"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 515,
+      "sha256": "e42b463d6f206fe53313192eb5e284eb54887d67f3a0c922f90383cc55c27789"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1078,
+      "sha256": "059de195737aff4afa48715eb672d1afdcaaf67732a2bea8102ebbb52e6718de"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8035,
+      "sha256": "56420f76ecc83c936b055475cf143f0afe969b3c58cd81762189979c92fdfb7f"
+    },
+    {
+      "path": "README_zh.md",
+      "bytes": 3377,
+      "sha256": "68333e8ec078b6eaab4f487837d2d36c8c7af2bfdb342f7b2babeef484202d8e"
+    },
+    {
+      "path": "caps_ppo/__init__.py",
+      "bytes": 216,
+      "sha256": "d31cc78dfd5b00cac83cf7d331f9df6c4e0bbf2e606b84da3eb56c383d66de43"
+    },
+    {
+      "path": "caps_ppo/buffer.py",
+      "bytes": 1774,
+      "sha256": "77225aecc7b347b00288b4146e348fd6f2e28208a7f1b4c758b6777bd6c9e116"
+    },
+    {
+      "path": "caps_ppo/checkpoint.py",
+      "bytes": 1449,
+      "sha256": "1f5cbbc6f8e7f1c04f6045b4928c28a5e0b8df4d854a5dbaf093d851dcbe472a"
+    },
+    {
+      "path": "caps_ppo/cli.py",
+      "bytes": 3566,
+      "sha256": "61b178b710fc8fe46be0077e0c92d82732f3f55cc53a4e58b98b0b334e34d051"
+    },
+    {
+      "path": "caps_ppo/inference.py",
+      "bytes": 1431,
+      "sha256": "68d3dbad6f75b0eb4854fb6ccd35f6eb063249209e2001b39947c4935780e554"
+    },
+    {
+      "path": "caps_ppo/interfaces.py",
+      "bytes": 2961,
+      "sha256": "6893f524268be4311713a16d62017dc01a243223c078e4144ffa9acc15447306"
+    },
+    {
+      "path": "caps_ppo/models.py",
+      "bytes": 4255,
+      "sha256": "8258f32e8af493f44a3ffa9bbe6e417be65950b18bb6fcdc8d7f4c0f68e4ebc5"
+    },
+    {
+      "path": "caps_ppo/synthetic.py",
+      "bytes": 2622,
+      "sha256": "b4b1a9ff00246feea037c7902d0800837050b90a0678bc6dc746571bf30ff829"
+    },
+    {
+      "path": "caps_ppo/training.py",
+      "bytes": 10857,
+      "sha256": "adc156fa287cfac5c92bef143a713b678e5fe974a8ed31a9f0add285d4844d25"
+    },
+    {
+      "path": "docs/architecture.jpg",
+      "bytes": 738842,
+      "sha256": "bf267ae1364a65dd4a7bbe8148708c597f39e2d4c1b0eca7ed3e67e9fc8e3915"
+    },
+    {
+      "path": "docs/interface.md",
+      "bytes": 6749,
+      "sha256": "f1d6a94f2defb658d42fbb366d94291803563b038c7b85a86b3fbd8a7c2fabf3"
+    },
+    {
+      "path": "docs/model_card.md",
+      "bytes": 3129,
+      "sha256": "8092131e31fd98d9c91eab54239602c614536a386e4657144004003827b55549"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 471,
+      "sha256": "258d5530855a307b210cf855b5952219c882099b3e28c2e83e6c00e0e3630fea"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 29,
+      "sha256": "ce1b53aac68d1db3361ce4ec6e95af1455832c18228fbfd7112d79fa8d0792ea"
+    },
+    {
+      "path": "tests/test_public_release.py",
+      "bytes": 4308,
+      "sha256": "802de11596293693909575e6428cd5bf94e87d92648a27d4c1822eb3644ca0d5"
+    },
+    {
+      "path": "weights/caps_ppo.pt",
+      "bytes": 3422419,
+      "sha256": "485c2bada74637c0c02fc3e920fa849c937aea5c3ea88f5a348d4dcf015d2815"
+    },
+    {
+      "path": "weights/manifest.json",
+      "bytes": 549,
+      "sha256": "619400090c2a42750a07cb262b9b02a9cb4d75f7a13dfaeb291f251e8359c0d0"
+    }
+  ]
+}

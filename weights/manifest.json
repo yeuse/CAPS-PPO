@@ -1,0 +1,14 @@
+{
+  "format": "plain PyTorch state_dict; tensors only",
+  "model": "CAPS-PPO",
+  "checkpoint_file": "weights/caps_ppo.pt",
+  "sha256": "485c2bada74637c0c02fc3e920fa849c937aea5c3ea88f5a348d4dcf015d2815",
+  "observation_dim": 114,
+  "action_dim": 181,
+  "tensor_count": 48,
+  "parameter_count": 852036,
+  "contains_optimizer": false,
+  "contains_training_metadata": false,
+  "contains_route_files": false,
+  "purpose": "Inference and continued training via a user-supplied environment adapter; not standalone reproduction of private-route results."
+}

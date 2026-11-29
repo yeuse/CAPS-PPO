@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "caps-ppo"
+version = "0.1.0"
+description = "Condition-aware PPO with Predictive Screening: data-free training core and released weights"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "torch>=2.6,<3"]
+license = {text = "MIT"}
+
+[project.scripts]
+caps-ppo = "caps_ppo.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["caps_ppo*"]
